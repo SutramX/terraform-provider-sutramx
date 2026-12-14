@@ -35,14 +35,14 @@ Read-Only:
 - `api_keys` (Number) API key limit; null means unlimited.
 - `description` (String)
 - `id` (String)
-- `markets` (List of String) `global` (USD) and/or `india` (INR).
+- `markets` (List of String) `global` and/or `india`. Every market is priced in USD.
 - `min_interval_seconds` (Number) Fastest check interval.
 - `monitors` (Number) Monitor limit.
 - `name` (String)
 - `popular` (Boolean)
-- `price_annual_inr` (Number)
+- `price_annual_inr` (Number) Null while every plan is priced in USD.
 - `price_annual_usd` (Number)
-- `price_monthly_inr` (Number)
+- `price_monthly_inr` (Number) Null while every plan is priced in USD.
 - `price_monthly_usd` (Number)
 - `probe_locations` (Number) Locations per monitor; null means every active location.
 - `sort_order` (Number)
