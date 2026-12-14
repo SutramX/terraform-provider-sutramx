@@ -35,7 +35,7 @@ Full reference: [`docs/`](docs/index.md). Examples: [`examples/`](examples/).
 
 ## Authentication
 
-Create an API key in SutramX under **Settings → API keys** and set `SUTRAMX_API_KEY` (or `api_key` in the provider block). The provider configuration, `api_key` included, is not written to the state file; prefer the environment variable anyway, since a variable passed to `api_key` is saved in plan files (`terraform plan -out`). The Free plan has no API keys. `sutramx_alert_channel` needs a key created with **Automation access**; monitors and status pages work with a standard key.
+Create an API key in SutramX under **Settings → API keys** and set `SUTRAMX_API_KEY` (or `api_key` in the provider block). The provider configuration, `api_key` included, is not written to the state file; prefer the environment variable anyway, since a variable passed to `api_key` is saved in plan files (`terraform plan -out`). The 7-day Trial includes 1 API key. `sutramx_alert_channel` needs a key created with **Automation access**; monitors and status pages work with a standard key.
 
 ## How it maps to SutramX
 
